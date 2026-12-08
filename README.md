@@ -1,76 +1,121 @@
-<h1 align="center">Hi 👋, I'm Yikeber Tesfie</h1>
-<h3 align="center">A 4th-Year Computer Science Student & Full-Stack Developer based in Ethiopia 🇪🇹</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YikeberTesfie&style=flat-square&color=blue" alt="Visitor Count" />
-  <img src="https://img.shields.io/badge/University-Woldia%20University-blue?style=flat-square&logo=gitbook" alt="Woldia University" />
-  <img src="https://img.shields.io/badge/Status-Seeking%20Opportunities-success?style=flat-square" alt="Status" />
+<div align="center">
+
+# 👋 Hi, I'm Yikeber Tesfie
+
+### Full-Stack Developer | Software Engineer | Lifelong Learner
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Computer+Science+Student;React+%7C+Next.js+%7C+Node.js;Always+Learning+%2C+Always+Building" />
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm a **4th-year Computer Science student at Woldia University, Ethiopia**, passionate about software engineering, full-stack development, and technology innovation.
+
+I'm a self-motivated developer with a strong ability to learn independently, explore new technologies, solve problems, and transform ideas into practical software solutions.
+
+- 🎓 Computer Science Student at Woldia University.
+- 💻 Full-Stack Web Developer.
+- 🧠 Independent learner and problem solver.
+- 🌱 Passionate about continuous learning and technological innovation.
+- 🔭 Building practical software applications and real-world projects.
+- 🎯 Aspiring Software Engineer.
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
+</p>
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,kotlin" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,mysql,mongodb" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
-- 🎓 I am currently a **4th-year Computer Science student** at **Woldia University**.
-- 🌱 Passionate about building robust **Full-Stack Web Applications** and exploring **Machine Learning** models.
-- 🛠️ Experienced in bridging backend APIs with local payment ecosystems and developing system architectures.
-- ⚡ Fun fact: I love combining low-level systems logic (C++) with modern web architectures.
+## 💡 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🛒 Online Electronics E-Commerce | E-commerce platform designed for the Ethiopian market. |
+| 🏨 Paradise Hotel System | Hotel reservation and management application. |
+| 👨‍💻 SmartFace Attendance | Face detection and recognition-based attendance system. |
 
 ---
 
-### 🚀 Tech Stack & Skills
+## 📊 GitHub Analytics
 
-<p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  
-  <br>
+<div align="center">
 
-  <!-- Frameworks & Libraries -->
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
 
-  <br>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
-  <!-- Databases & Tools -->
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Code::Blocks-38A169?style=for-the-badge&logo=gnubash&logoColor=white" />
-</p>
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-### 💼 Featured Projects
+## 🌱 Currently Exploring
 
-| Project Name | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **Paradise Hotel Management System** | Full-stack hotel reservation & food-ordering web platform featuring automated room management and local Ethiopian payment integrations (Chapa, Telebirr, CBE). | `React`, `Node.js`, `Express.js`, `MongoDB` |
-| **Student Academic Outcome Predictor** | Machine learning script pipeline parsing student records from document records to forecast GPA and pass/fail standings. | `Python`, `Scikit-Learn`, `Pandas` |
-| **Retro C++ Graphics Snake Game** | Interactive desktop game built with custom graphics configurations (`graphics.h`/SFML), featuring customized head animations, pause menus, and binary high-score persistence. | `C++`, `MinGW`, `Graphics Libraries` |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YikeberTesfie&show_icons=true&theme=radical&hide_border=true" alt="Yikeber's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YikeberTesfie&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YikeberTesfie&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
+- Advanced Full-Stack Development
+- Software Architecture and Design Patterns
+- Backend Engineering
+- Database Design and Optimization
+- Scalable and Maintainable Applications
 
 ---
 
-### 📫 Connect With Me
-- 📧 Institutional Email: `yikeber.tesfie@wldu.edu.et`
-- 💼 LinkedIn: [Yikeber Tesfie](https://linkedin.com) *(Update with your link)*
-- 🐙 GitHub: [@YikeberTesfie](https://github.com/YikeberTesfie)
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 Developer's Mindset
+
+*"The best way to predict the future is to build it."*
+
+**Thanks for visiting my GitHub profile! ⭐**
+
+</div>
