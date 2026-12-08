@@ -48,6 +48,29 @@ const yikeber = {
 | **Programming** | Python, C++, Java, Kotlin |
 | **Tools** | Git, GitHub, VS Code |
 
+## 💻 Coding in VS Code
+
+A little peek at the kind of code I enjoy writing:
+
+<div align="center">
+
+[![VS Code](https://img.shields.io/badge/Made%20with-Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+
+</div>
+
+```typescript
+// building, learning, and improving one project at a time
+const nextProject = {
+  idea: "Make something useful",
+  stack: ["React", "Next.js", "Node.js"],
+  plan: ["Design", "Code", "Test", "Learn", "Repeat"]
+};
+
+console.log("🚀 Let's build it!");
+```
+
+> **Live coding activity:** GitHub's contribution graph and language stats below update from my public GitHub activity. For real-time editor hours, a WakaTime account and public stats setup are required.
+
 ## 🚀 My Projects
 
 Here are the public project repositories on my GitHub profile:
