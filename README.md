@@ -1,121 +1,70 @@
-
 <div align="center">
 
 # 👋 Hi, I'm Yikeber Tesfie
 
-### Full-Stack Developer | Software Engineer | Lifelong Learner
+### Full-Stack Web Developer · Computer Science Student · Lifelong Learner
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Computer+Science+Student;React+%7C+Next.js+%7C+Node.js;Always+Learning+%2C+Always+Building" />
-</p>
+I enjoy turning ideas into useful web applications and learning how things work by building them.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=Yikeberdev&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/Yikeberdev)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a **4th-year Computer Science student at Woldia University, Ethiopia**, passionate about software engineering, full-stack development, and technology innovation.
+I'm a **4th-year Computer Science student at Woldia University** and a self-motivated developer who enjoys creating practical software. I learn independently, take on new challenges, and keep growing through hands-on projects.
 
-I'm a self-motivated developer with a strong ability to learn independently, explore new technologies, solve problems, and transform ideas into practical software solutions.
+- 🎓 Studying Computer Science at Woldia University, Ethiopia
+- 🌐 Focused on full-stack web development
+- 🧠 Enjoy learning independently and solving problems
+- 🚀 Interested in building useful, user-friendly applications
+- 🌱 Always exploring new tools and ways to improve
 
-- 🎓 Computer Science Student at Woldia University.
-- 💻 Full-Stack Web Developer.
-- 🧠 Independent learner and problem solver.
-- 🌱 Passionate about continuous learning and technological innovation.
-- 🔭 Building practical software applications and real-world projects.
-- 🎯 Aspiring Software Engineer.
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### Frontend Development
+## 🧰 Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,python,cpp,java,kotlin,git,github,vscode" alt="Technologies: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, NestJS, Python, C++, Java, Kotlin, Git, GitHub, and VS Code" />
 </p>
 
-### Backend Development
+**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js  
+**Backend:** Node.js, NestJS  
+**Programming languages:** Python, C++, Java, Kotlin  
+**Tools:** Git, GitHub, VS Code
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
-</p>
+## 🌟 Featured Projects
 
-### Programming Languages
+### 🏨 [Paradise Hotel](https://github.com/Yikeberdev/paradise-hotel)
+A hotel reservation and management web application.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,kotlin" />
-</p>
+[![Live demo](https://img.shields.io/badge/Live%20Demo-Visit%20site-2ea44f?style=flat&logo=vercel)](https://paradise-hotel-tau.vercel.app)
 
-### Tools & Platforms
+### 💻 [Personal Portfolio](https://github.com/Yikeberdev/Yikeberdevop)
+My developer portfolio, showcasing my background, skills, and work.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,mysql,mongodb" />
-</p>
+[![Visit portfolio](https://img.shields.io/badge/Portfolio-Visit%20site-0e75b6?style=flat&logo=github)](https://yikeberdev.github.io/Yikeberdevop/)
 
----
+> Explore my [repositories](https://github.com/Yikeberdev?tab=repositories) for more projects and experiments.
 
-## 💡 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🛒 Online Electronics E-Commerce | E-commerce platform designed for the Ethiopian market. |
-| 🏨 Paradise Hotel System | Hotel reservation and management application. |
-| 👨‍💻 SmartFace Attendance | Face detection and recognition-based attendance system. |
-
----
-
-## 📊 GitHub Analytics
+## 📈 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yikeberdev&show_icons=true&theme=tokyonight&hide_border=true" alt="Yikeber's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yikeberdev&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages on GitHub" />
 
 </div>
 
----
+## 🤝 Let's Connect
 
-## 🌱 Currently Exploring
-
-- Advanced Full-Stack Development
-- Software Architecture and Design Patterns
-- Backend Engineering
-- Database Design and Optimization
-- Scalable and Maintainable Applications
-
----
-
-## 🤝 Connect With Me
+- GitHub: [@Yikeberdev](https://github.com/Yikeberdev)
+- Portfolio: [yikeberdev.github.io/Yikeberdevop](https://yikeberdev.github.io/Yikeberdevop/)
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+*“Keep learning, keep building, and keep moving forward.”*
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Developer's Mindset
-
-*"The best way to predict the future is to build it."*
-
-**Thanks for visiting my GitHub profile! ⭐**
+⭐ Thanks for stopping by!
 
 </div>
